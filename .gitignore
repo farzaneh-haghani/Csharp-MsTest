@@ -1,0 +1,40 @@
+# Visual Studio / .NET ignores
+
+# Build outputs
+bin/
+obj/
+
+# VS local files
+.vs/
+*.user
+*.suo
+
+# Test results
+TestResults/
+
+# NuGet
+**/packages/
+*.nupkg
+# Restore outputs
+project.lock.json
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+*.temp
+~$*
+
+# Resharper / Rider
+_ReSharper.Caches/
+.idea/
+*.DotSettings.user
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# Publish artifacts
+**/publish/
